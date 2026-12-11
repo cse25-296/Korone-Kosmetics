@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f8f0e9">
+    <meta name="description" content="Explore a personal Korone hair journey, from the before photo to the after check-in.">
+    <title>Hair Journeys — Korone Kosmetics</title>
+    <link rel="icon" type="image/jpeg" href="assets/hot-oil-treatment.jpeg">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="results.css">
+    <script src="navigation.js" defer></script>
+    <script src="results.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#mainContent">Skip to content</a>
+    <div class="announcement">
+      <p>Real routines, shared with Korone <span aria-hidden="true">✳</span> Hair journeys</p>
+      <a href="index.html#shop">Meet the scalp duo <span aria-hidden="true">→</span></a>
+    </div>
+
+    <header class="site-header">
+      <a class="wordmark" href="index.html" aria-label="Korone Kosmetics home">
+        <span class="wordmark-name">KORONE</span>
+        <span class="wordmark-subtitle">KOSMETICS <span aria-hidden="true">KK</span></span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primaryNav">
+        <span class="menu-toggle-label">Menu</span>
+        <span class="menu-toggle-lines" aria-hidden="true"><i></i><i></i></span>
+      </button>
+
+      <nav class="primary-nav" id="primaryNav" aria-label="Main navigation">
+        <a href="index.html#shop">The shop</a>
+        <a href="index.html#ritual">Our ritual</a>
+        <a href="index.html#community">Creator stories</a>
+        <a href="results.html" aria-current="page">Hair journeys</a>
+        <a href="index.html#about">Our story</a>
+      </nav>
+
+      <a class="bag-button journey-shop-link" href="index.html#shop"><span>Shop</span><span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main id="mainContent">
+      <section class="journey-hero section-wrap">
+        <div class="journey-intro">
+          <p class="eyebrow"><span class="eyebrow-mark" aria-hidden="true">✳</span> The Korone hair journal</p>
+          <h1>Every journey<br>starts at the <em>roots.</em></h1>
+          <p class="journey-lede">A personal hair story, shared in two moments. Explore the routine, celebrate the progress, and remember that every head of hair has its own journey.</p>
+          <a class="button button-dark" href="#journey">See the journey <span aria-hidden="true">↓</span></a>
+          <p class="journey-note">REAL ROUTINES <span aria-hidden="true">✳</span> PERSONAL STORIES</p>
+        </div>
+        <figure class="journey-cover">
+          <img src="assets/mask-spray-lilies.jpeg" alt="Korone detox mask and scalp spray styled with water lilies" fetchpriority="high" decoding="async">
+          <figcaption><span>ROOTED IN CARE</span><span>THE KORONE EDIT</span></figcaption>
+          <span class="journey-cover-stamp" aria-hidden="true">A LITTLE<br>ROOT LOVE</span>
+        </figure>
+      </section>
+
+      <section class="journey-results" id="journey" aria-labelledby="journeyTitle">
+        <div class="journey-results-inner section-wrap">
+          <div class="journey-results-heading">
+            <p class="eyebrow">01 / A personal hair journey</p>
+            <h2 id="journeyTitle">Before &amp; <em>after.</em></h2>
+            <p>The before-and-after photos capture two moments from a personal hair journey. Every head of hair has its own pace and progress.</p>
+          </div>
+
+          <div class="journey-pair">
+            <figure class="journey-frame journey-frame-before">
+              <span class="journey-label">BEFORE</span>
+              <a class="journey-photo-link" href="assets/hair-before.jpg" data-photo-caption="Before — the starting point" aria-label="View the full-size before photo">
+                <img src="assets/hair-before.jpg" alt="Before photo: a woman with short natural hair" loading="lazy" decoding="async">
+                <span class="journey-photo-action" aria-hidden="true">VIEW PHOTO ↗</span>
+              </a>
+              <figcaption><span>THE STARTING POINT</span><span>01</span></figcaption>
+            </figure>
+            <div class="journey-bridge" aria-hidden="true">
+              <span>ROOTED</span><i>✳</i><span>IN CARE</span>
+            </div>
+            <figure class="journey-frame journey-frame-after">
+              <span class="journey-label">AFTER</span>
+              <a class="journey-photo-link" href="assets/hair-after.jpg" data-photo-caption="After — the routine in action" aria-label="View the full-size after photo">
+                <img src="assets/hair-after.jpg" alt="After photo: a woman applying Korone treatment to her roots" loading="lazy" decoding="async">
+                <span class="journey-photo-action" aria-hidden="true">VIEW PHOTO ↗</span>
+              </a>
+              <figcaption><span>THE ROUTINE IN ACTION</span><span>02</span></figcaption>
+            </figure>
+          </div>
+          <p class="journey-disclaimer">A personal experience, not a promise of results. Hair and scalp journeys vary from person to person.</p>
+        </div>
+      </section>
+
+      <section class="journey-routine section-wrap">
+        <div class="journey-routine-photo">
+          <img src="assets/mask-spray-display.jpeg" alt="Korone detox mask and scalp spray arranged with a flower" loading="lazy" decoding="async">
+          <span>THE TWO-STEP RESET <b>✳</b></span>
+        </div>
+        <div class="journey-routine-copy">
+          <p class="eyebrow">02 / Your ritual, your rhythm</p>
+          <h2>Care for your roots.<br><em>Celebrate your journey.</em></h2>
+          <p>Korone’s scalp-care duo pairs a deep-cleansing mask with a refreshing spray. Make it part of a routine that feels right for you, and follow the directions on each product.</p>
+          <a class="text-link text-link-dark" href="index.html#shop">Explore the scalp reset duo <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+    </main>
+
+    <dialog class="photo-viewer" id="photoViewer" aria-labelledby="photoViewerTitle">
+      <div class="photo-viewer-content">
+        <div class="photo-viewer-header">
+          <p class="eyebrow" id="photoViewerTitle">Full-size hair journey photo</p>
+          <button class="photo-viewer-close" type="button">← Back to journey</button>
+        </div>
+        <img class="photo-viewer-image" id="photoViewerImage" alt="">
+        <p class="photo-viewer-caption" id="photoViewerCaption"></p>
+      </div>
+    </dialog>
+
+    <footer class="site-footer">
+      <a class="wordmark wordmark-footer" href="index.html" aria-label="Korone Kosmetics home">
+        <span class="wordmark-name">KORONE</span>
+        <span class="wordmark-subtitle">KOSMETICS <span aria-hidden="true">KK</span></span>
+      </a>
+      <p>Thoughtful care, from root to tip.</p>
+      <a class="footer-results" href="results.html" aria-current="page">Hair journeys ↗</a>
+      <a class="footer-top" href="#mainContent">Back to top ↑</a>
+      <small>© <span id="currentYear">2026</span> Korone Kosmetics</small>
+    </footer>
+  </body>
+</html>
