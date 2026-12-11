@@ -102,7 +102,7 @@
 
 .journey-cover-stamp::after {
   color: var(--copper);
-  content: "✳";
+  content: "\2733\FE0E";
   font-size: 16px;
 }
 
