@@ -1,0 +1,64 @@
+.info-main { overflow: hidden; }
+
+.info-hero { padding-block: 74px 48px; }
+.info-hero h1 { margin-bottom: 18px; }
+.info-lede { max-width: 610px; margin-bottom: 28px; color: var(--muted); font-size: 14px; line-height: 1.8; }
+.demo-notice { max-width: 720px; padding: 17px 20px; display: grid; gap: 4px; border-left: 3px solid var(--terracotta); background: #efe1d7; color: var(--wine); font-size: 12px; }
+.demo-notice strong { font-size: 11px; letter-spacing: .08em; text-transform: uppercase; }
+.demo-notice span { color: var(--muted); line-height: 1.6; }
+
+.info-jump { padding-block: 19px; display: flex; flex-wrap: wrap; gap: 12px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.info-jump a { padding: 8px 12px; border: 1px solid var(--line); color: var(--wine); font-size: 10px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+.info-jump a:hover { border-color: var(--wine); background: var(--wine); color: var(--paper); }
+
+.info-section { padding-block: 78px; scroll-margin-top: 90px; }
+.info-section-heading { max-width: 720px; margin-bottom: 30px; }
+.info-section-heading .eyebrow { margin-bottom: 12px; }
+.info-section-heading h2, .info-columns h2, .contact-inner h2 { margin-bottom: 16px; font-size: clamp(38px, 5vw, 56px); }
+.faq-list { border-top: 1px solid var(--line); }
+.faq-list details { border-bottom: 1px solid var(--line); }
+.faq-list summary { position: relative; padding: 19px 42px 19px 2px; color: var(--wine); font-family: var(--serif); font-size: 20px; cursor: pointer; list-style: none; }
+.faq-list summary::-webkit-details-marker { display: none; }
+.faq-list summary::after { position: absolute; top: 50%; right: 7px; color: var(--terracotta); content: "+"; font-family: var(--sans); font-size: 22px; transform: translateY(-50%); }
+.faq-list details[open] summary::after { content: "−"; }
+.faq-list details p { max-width: 760px; margin: -2px 40px 20px 2px; color: var(--muted); font-size: 12px; line-height: 1.8; }
+
+.info-section-tinted { background: #efe1d7; }
+.info-columns { display: grid; grid-template-columns: .9fr 1.1fr; align-items: start; gap: 8%; }
+.info-columns > div:first-child > p:last-child { max-width: 430px; color: var(--muted); font-size: 12px; line-height: 1.8; }
+.info-card { padding: 25px 28px; background: var(--paper); }
+.info-card h3 { margin: 0 0 15px; color: var(--wine); font-family: var(--serif); font-size: 22px; font-weight: 400; }
+.info-card h3:not(:first-child) { margin-top: 24px; }
+.info-card dl { margin: 0; }
+.info-card dl div { padding: 10px 0; display: flex; justify-content: space-between; gap: 18px; border-top: 1px solid var(--line); font-size: 11px; }
+.info-card dt { color: var(--muted); }
+.info-card dd { margin: 0; color: var(--wine); font-weight: 700; text-align: right; }
+.info-card > p:not(.info-small-note) { margin-bottom: 0; color: var(--muted); font-size: 12px; line-height: 1.8; }
+.info-small-note { margin: 12px 0 0; padding: 10px; background: #f8f0e9; color: var(--muted); font-size: 10px; line-height: 1.6; }
+
+.terms-intro { color: var(--muted); font-size: 12px; line-height: 1.8; }
+.terms-list { margin: 0; padding: 0; list-style: none; counter-reset: terms; }
+.terms-list li { padding: 17px 0 17px 44px; position: relative; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; line-height: 1.8; counter-increment: terms; }
+.terms-list li::before { position: absolute; top: 18px; left: 2px; color: var(--terracotta); content: counter(terms, decimal-leading-zero); font-size: 10px; font-weight: 700; letter-spacing: .1em; }
+.terms-list strong { color: var(--wine); }
+.legal-note { margin: 18px 0 0; color: var(--muted); font-size: 10px; line-height: 1.7; }
+.privacy-copy { max-width: 760px; }
+.privacy-copy .eyebrow { margin-bottom: 12px; }
+.privacy-copy h2 { margin-bottom: 18px; font-size: clamp(38px, 5vw, 56px); }
+.privacy-copy > p:not(.eyebrow) { color: var(--muted); font-size: 12px; line-height: 1.8; }
+
+@media (max-width: 700px) {
+  .info-hero { padding-block: 52px 35px; }
+  .info-section { padding-block: 58px; }
+  .info-columns { grid-template-columns: 1fr; gap: 28px; }
+  .info-section-heading h2, .info-columns h2 { font-size: 42px; }
+  .info-card { padding: 22px 19px; }
+}
+
+@media (max-width: 420px) {
+  .info-jump { gap: 7px; }
+  .info-jump a { padding: 7px 9px; font-size: 8px; }
+  .faq-list summary { font-size: 18px; }
+  .info-card dl div { flex-direction: column; gap: 4px; }
+  .info-card dd { text-align: left; }
+}

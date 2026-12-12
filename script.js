@@ -7,7 +7,7 @@ const bagItems = document.querySelector(".bag-items");
 const bagSubtotal = document.querySelector(".bag-subtotal strong");
 const whatsappOrderLink = document.querySelector(".whatsapp-order");
 const bag = new Map();
-const businessWhatsAppUrl = "https://wa.me/26774475569";
+const businessWhatsAppUrl = "https://wa.me/26778680396";
 const products = {
   duo: {
     name: "The Scalp Reset Duo",
@@ -27,7 +27,7 @@ function updateBag() {
   const orderLines = Array.from(bag.entries()).map(([id, item]) => {
     return `${item.quantity} × ${products[id].name} — Pula ${item.quantity * item.price}`;
   });
-  const message = `Hi Korone Kosmetics! I'd like to order:\n${orderLines.join("\n")}\nTotal: Pula ${subtotal}`;
+  const message = `Hi Korone Kosmetics! I'd like to order:\n${orderLines.join("\n")}\nItems subtotal: Pula ${subtotal}\nPlease confirm availability, delivery or collection, any delivery fee, and payment method.`;
   whatsappOrderLink.href = quantity > 0
     ? `${businessWhatsAppUrl}?text=${encodeURIComponent(message)}`
     : businessWhatsAppUrl;
